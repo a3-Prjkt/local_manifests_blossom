@@ -5,25 +5,24 @@
   <remote name="25ji" fetch="https://github.com/25ji-Telegram-de" />
   <remote name="astechpro20" fetch="https://github.com/AsTechpro20" />
   <remote name="LOS" fetch="https://github.com/LineageOS" />
+  <remote name="a3" fetch="https://github.com/a3-prjkt" />
+  <remote name="xiaomi-mt6765-dev" fetch="https://github.com/xiaomi-mt6765-dev" />
 
   <!-- Device Trees -->
-  <project path="device/xiaomi/blossom" name="android_device_xiaomi_blossom" remote="astechpro20" revision="lineage-20" />
-
+  <project path="device/xiaomi/blossom" name="android_device_xiaomi_blossom" remote="a3" revision="lineage-20" />
+  
   <!-- SELinux Policies -->
   <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="LOS" revision="lineage-20" />
-  
+
   <!-- Hardware Supports -->
   <project path="hardware/mediatek" name="android_hardware_mediatek" remote="t25" revision="lineage-20_blossom" />
 
   <!-- Kernel Trees -->
-  <project path="device/xiaomi/blossom-kernel" name="device_xiaomi_blossom-kernel" remote="t25" revision="lineage-20">
+  <project path="device/xiaomi/blossom-kernel" name="kernel_prebuilt_blossom" remote="a3" revision="17.0">
     <linkfile src="headers" dest="kernel/xiaomi/blossom" />
   </project>
 
   <!-- Vendor Trees -->
-  <project path="vendor/xiaomi/blossom" name="proprietary_vendor_xiaomi_blossom" remote="t25" revision="lineage-20" />
-
-  <!-- RevampedFMRadio -->
-  <project path="packages/apps/RevampedFMRadio" name="android_packages_apps_RevampedFMRadio" remote="25ji" revision="tomfoolery" />
+  <project path="vendor/xiaomi/blossom" name="proprietary_vendor_xiaomi_blossom" remote="a3" revision="lineage-20" />
 
 </manifest>
